@@ -1,5 +1,7 @@
 # THIS COMPONENT IS DEPRECATED AND IS NOT MAINTAINED ANYMORE
 
+To send KrakenD metrics to InfluxDB, use OpenTelemetry instead: see [InfluxDB](https://www.krakend.io/docs/telemetry/influxdb/) in the documentation and [krakend-otel](https://github.com/krakend/krakend-otel).
+
 ## Local dev
 
 Start the influx container
